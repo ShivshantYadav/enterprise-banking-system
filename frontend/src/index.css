@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  background-color: #f5f7fa;
+}
+
+.sidebar-item {
+  @apply flex items-center gap-3 px-4 py-3 rounded-lg cursor-pointer transition-all duration-200;
+}
+
+.sidebar-item:hover {
+  @apply bg-primary-700;
+}
+
+.sidebar-item.active {
+  @apply bg-primary-700 font-semibold;
+}
+
+.card {
+  @apply bg-white rounded-xl shadow-sm border border-gray-100 p-6;
+}
+
+.btn-primary {
+  @apply bg-primary-800 text-white px-6 py-2.5 rounded-lg hover:bg-primary-900 transition-colors font-medium;
+}
+
+.btn-secondary {
+  @apply bg-gray-100 text-gray-700 px-6 py-2.5 rounded-lg hover:bg-gray-200 transition-colors font-medium;
+}
+
+.input-field {
+  @apply w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent;
+}
+
+.badge-success { @apply bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full font-medium; }
+.badge-warning { @apply bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded-full font-medium; }
+.badge-danger  { @apply bg-red-100 text-red-800 text-xs px-2 py-1 rounded-full font-medium; }
+.badge-info    { @apply bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full font-medium; }

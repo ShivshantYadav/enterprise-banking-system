@@ -1,0 +1,9 @@
+-- Banking System Database Initialization
+-- Seed accounts (admin, manager, customer) are now created automatically by
+-- DataInitializer.java on startup using Spring's PasswordEncoder.
+-- This guarantees correct BCrypt hashes — no more hardcoded hash mismatches.
+--
+-- Default credentials:
+--   Admin:    admin@bank.com    / Admin@123
+--   Manager:  manager@bank.com  / Manager@123
+--   Customer: customer@bank.com / Customer@123
